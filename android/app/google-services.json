@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "267119941543",
+    "project_id": "livestock-81262",
+    "storage_bucket": "livestock-81262.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267119941543:android:af10b3d0fa1c2bf1be0882",
+        "android_client_info": {
+          "package_name": "com.example.livestock"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6WI6yk3385CBJzbOir1Pjg7VI9IgKIBE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
