@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:fl_chart/fl_chart.dart'; // Importing fl_chart for graphs
 import 'community.dart';
 import 'view_livestock.dart';
 import 'market.dart';
@@ -44,6 +45,11 @@ class _HomeScreensState extends State<HomeScreens> {
   late PageController _pageController;
 
   int totalLivestock = 75 + 50 + 100 + 20 + 40 + 30 + 20 + 2;
+
+  // Sample data for Heart Rate and Temperature
+  final List<double> heartRates = [78, 82, 80, 85, 76, 79, 82];
+  final List<double> temperatures = [39.5, 39.7, 39.6, 39.8, 39.4, 39.5, 39.6];
+  final List<String> days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
   @override
   void initState() {
@@ -551,6 +557,13 @@ class _HomeScreensState extends State<HomeScreens> {
                         ),
                       ),
                     ),
+                    Center(
+                      child: Text(
+                        "Heart Rate and Temperature for Livestock ID: 001",
+                        style: TextStyle(
+                            fontSize: 20, fontWeight: FontWeight.bold),
+                      ),
+                    ),
                     Padding(
                       padding: const EdgeInsets.only(top: 16.0),
                       child: SizedBox(
@@ -619,6 +632,52 @@ class _HomeScreensState extends State<HomeScreens> {
                       ),
                     ),
                     SizedBox(height: 16),
+                    // New section for displaying temperature and heart rate
+                    Center(
+                      child: Text(
+                        "Temperature and Heart Rate",
+                        style: TextStyle(
+                            fontSize: 20, fontWeight: FontWeight.bold),
+                      ),
+                    ),
+                    SizedBox(height: 16),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceAround,
+                      children: [
+                        Column(
+                          children: [
+                            Text(
+                              "Temperature",
+                              style: TextStyle(fontSize: 16),
+                            ),
+                            SizedBox(height: 8),
+                            Text(
+                              "60 °C", // Fixed temperature value
+                              style: TextStyle(
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ],
+                        ),
+                        Column(
+                          children: [
+                            Text(
+                              "Heart Rate",
+                              style: TextStyle(fontSize: 16),
+                            ),
+                            SizedBox(height: 8),
+                            Text(
+                              "88 bpm", // Fixed heart rate value
+                              style: TextStyle(
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
                   ],
                 ),
               ),
