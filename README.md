@@ -143,9 +143,9 @@ The hardware is a **helmet-like wearable** designed for goats and cows.
 | 🌡 Body temperature | Fever or a sharp drop can signal serious illness that needs quick attention |
 | 💓 Blood pressure | Abnormal values can point to circulatory stress, shock or dehydration |
 | 🩸 Blood sugar | Unusual levels can indicate metabolic disorders that may weaken the animal |
-| ❤️ Heart rate *(proposed)* | A very fast or slow heartbeat can be a sign of pain, stress or illness |
-| 🌬 Respiration rate *(proposed)* | Laboured or rapid breathing may indicate heat stress or respiratory trouble |
-| 🏃 Activity level *(proposed)* | Unusual stillness or restlessness is often an early sign that something is wrong |
+| ❤️ Heart rate | A very fast or slow heartbeat can be a sign of pain, stress or illness |
+| 🌬 Respiration rate | Laboured or rapid breathing may indicate heat stress or respiratory trouble |
+| 🏃 Activity level | Unusual stillness or restlessness is often an early sign that something is wrong |
 
 <!-- Add a photo of the device here: ![Wearable device](assets/device.jpg) -->
 
