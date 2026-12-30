@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="LIVESTOCK: Smart Livestock Health Monitoring System" width="100%">
+  <img src="banner.svg" alt="LIVESTOCK: Smart Livestock Health Monitoring System" width="100%">
 </p>
 
 <p align="center"><b>Listen to your herd before it’s too late.</b></p>
